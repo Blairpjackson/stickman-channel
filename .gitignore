@@ -1,0 +1,4 @@
+# Final renders are too big for GitHub (100MB file limit)
+**/renders/
+*.mov
+.DS_Store
