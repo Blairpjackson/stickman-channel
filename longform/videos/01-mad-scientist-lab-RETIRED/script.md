@@ -1,5 +1,7 @@
 # Stickman Escapes the Mad Scientist's Lab — Script
 
+> **RETIRED (2026-12-01):** the tutorial creator made this exact video. Kept only as an example of the long-form script format.
+
 Narrated, ~9–10 min, ~1,450 words at ~145 words/min, ~110 clips of ~5 sec.
 Editable doc version: https://claude.ai/artifact/5FQTFJDKz6rF4qBgy3DjaX
 

@@ -22,7 +22,7 @@ All built on proven patterns, rewritten as original (no Minecraft, no copied cha
 13. Stickman Survives 100 Floors of Traps — each floor harder.
 
 ## Pattern 4: Escape / survival
-14. **Stickman Escapes the Mad Scientist's Lab** — ✅ chosen, video 01
+14. ~~Stickman Escapes the Mad Scientist's Lab~~ — retired: the tutorial creator made this exact video
 15. Stickman: 30 Days Locked in a Theme Park
 16. Stickman vs. The Haunted Hotel Elevator — every floor it opens onto is worse.
 

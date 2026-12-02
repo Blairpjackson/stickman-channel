@@ -1,33 +1,45 @@
-# Rules for Claude in this repo
+# Claude: read this first
 
-## Approval before spending credits
-- ALWAYS show the full script line, prompt and settings for each shot first, and wait for Blair's approval before generating anything.
-- Put the script (Narrator:) line at the top of each shot so it's easy to see.
-- Work one chapter at a time. Stop after each chapter and show results.
-- Before a new chapter, give a credit estimate.
-- If a prompt was already generated and gets re-sent, say "we did this one" instead of regenerating.
+This repo is Blair's **stickman channel**: faceless animated YouTube Shorts (main format) in the proven "hidden reason why" story formula, made with Claude + Higgsfield. Long-form stickman videos (8–10 min) are **parked** in `longform/` for later.
 
-## Models and settings
-- Start frames and elements: GPT Image 2.6 Flare (not plain GPT Image 2).
-- Start frames show the character mid-action on the line being narrated, with varied natural expressions.
-- Narrator voice: one calm narrator, locked for every upload (see elements/README.md once picked).
+**At the start of every session:** read `HANDOFF.md` (where we are + next step), then `PROGRESS.md`. Before working on a video, read the skills in `.claude/skills/stick-*` and the video's folder. Then tell Blair in 2–3 lines where things stand and what the next step is, and wait.
 
-## Naming (Higgsfield elements)
-- Characters start with `char_`, locations with `loc_`, props with `prop_`.
-- Reference them by tag in prompts (e.g. @char_stickman). Each prompt is one copy-ready block.
-- Tell Blair when a scene needs a new prop element that doesn't exist yet.
+## Rules (Blair's preferences, always follow)
+1. **Show the script line, full prompt and settings for every shot BEFORE generating anything. Wait for approval.** Put the script line highlighted at the top of each shot. (The night agent builds only `approved` queue entries; that is Blair's approval.)
+2. **One image per prompt.** No duplicate variations unless Blair asks.
+3. **One step at a time** in chat. Finish a step, show it, ask before moving on.
+4. Images: **GPT Image 2.6 Flare** (`gpt_image_2_6_flare`). Higgsfield only.
+5. Element names: `char_` characters, `loc_` locations, `prop_` props. Reference them in prompts as `@name`, and in tool calls as `<<<element_id>>>`. Tell Blair when a new element is needed.
+6. Each prompt is one copy-ready block.
+7. **Facts:** every "you see, in real life…" payoff must be true, with **2 opened sources** listed in the queue entry. Legends and disputed claims are worded as such or dropped.
+8. **Copy the format, never the content.** We model Ricks Clips' structure (`research/ricks-clips-study.md`). Never reuse their scripts, topics word for word, or art.
+9. Credits are limited: quote the cost before generating, use the cheapest setup that works (`stick-pipeline`).
+10. **vidIQ costs money:** never spend credits without Blair's OK, never at night.
+11. **Never post** anything. Blair says "post it".
+12. Blair is learning marketing strategy: explain *why* you recommend something, and challenge weak assumptions.
+13. Save as you go: scripts, prompts, settings, job IDs and element IDs go in the repo. Commit and push after each step. Big media stays in Higgsfield, not the repo.
+14. Update `HANDOFF.md` and `PROGRESS.md` at the end of each session.
 
-## Story rules (every script)
-- 8–10 minutes, narrated, every spoken line starts with "Narrator:".
-- A problem in the first 10 seconds.
-- Every time the hero is about to win, something worse happens.
-- Every chapter ends on a cliffhanger. Biggest moment saved for the end.
-- Sound effect cues for key actions.
+## Skills in this repo (`.claude/skills/`)
+- `stick-script`: topic test, fact rule, the 7-beat formula, timing, publish copy
+- `stick-style`: the locked look, character rules, prompt templates
+- `stick-pipeline`: build steps, models, settings, costs, assembly, saving
 
-## Style
-- Original characters and worlds only. Copy story structure from big channels, never their characters, look or branded worlds (no Minecraft, no Alan Becker figures).
-- Thumbnails: no text, instantly readable action, the hero plus one focal object.
+Account skills to use too: `script-guard` before generating, `thumbnail-maker` for thumbnails.
 
-## Saving
-- Save frames to `videos/NN-name/frames/`, clips to `clips/`, voiceover/SFX/music to `audio/`, final MP4 to `renders/`.
-- Commit and push after each chapter.
+## Key IDs
+See `channel/higgsfield-ids.md` (nothing made yet).
+
+## Map
+| Path | What it is |
+| --- | --- |
+| `HANDOFF.md` / `PROGRESS.md` | Where we are / dated log |
+| `approved-queue.md` | Drafts → approved → built → posted |
+| `agents/` | Researcher, Builder and the nightly scheduled-task prompt |
+| `channel/` | Branding, Higgsfield IDs |
+| `research/` | Ricks Clips study (format source), model cost test, reference video + Alan Becker notes |
+| `ideas/` | Shorts ideas, parked long-form ideas |
+| `videos/NNN-name/` | One folder per Short |
+| `longform/` | Parked long-form workflow, prompts, elements, retired video 01 |
+| `reports/` | Nightly build/research reports |
+| `tools/` | `tighten_pauses.py`, `assemble.py`, `add_thumbnail_text.py` (run in the Higgsfield sandbox) |

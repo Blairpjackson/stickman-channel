@@ -17,7 +17,7 @@ Write an 8 to 10 minute narrated script. Start with a problem in the first ten s
 
 ## Production (Claude Code)
 ```
-Read CLAUDE.md and videos/[NN-name]/script.md. Check which elements the script needs and tell me any that don't exist yet. Then play me 3 calm narrator voices if none is locked yet.
+Read CLAUDE.md and longform/videos/[NN-name]/script.md. Check which elements the script needs and tell me any that don't exist yet. Then play me 3 calm narrator voices if none is locked yet.
 Then do CHAPTER 1 ONLY: for each scene, show me the Narrator line, the start-frame prompt and the settings, and wait for my approval. After I approve, generate start frames with GPT Image 2.6 Flare using the locked elements, animate each into a ~5 sec clip, and generate the voiceover and SFX. Save everything into the video folder. Stop and show me before continuing.
 ```
 
